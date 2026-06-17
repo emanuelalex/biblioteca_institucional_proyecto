@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 import dotenv from "dotenv";
 import express from "express"
 import cors from "cors";
-import { libros } from "./backend/controllers/bilbioteca.controllers";
+import { libros } from "./backend/controllers/bilbioteca.controllers.js";
 dotenv.config(); 
 mongoose.connect(process.env.urlbd) 
 .then( () =>{
