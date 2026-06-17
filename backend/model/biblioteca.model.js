@@ -8,4 +8,4 @@ const schemabiblioteca = new schema({
     id_categoria :Number
 
 }); 
-export const biblioteca_tabla = model("si se creo el schema",schemabiblioteca)
+export const biblioteca_tabla = model("si se creo el schema",schemabiblioteca);

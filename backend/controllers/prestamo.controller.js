@@ -9,13 +9,13 @@ TablaPrestamos.createTable({
 }, {
     id_prestamo: 16532156
     id_ejemplar: 2
-     nombre: "María Rodríguez",
+     nombre: "María Rodríguez"
     fecha_prestamo: "2024-06-08"
     fecha_devolucion_prevista: "2024-07-23"
 }, {
     id_prestamo: 16532184
     id_ejemplar: 3
-    nombre: "Carlos Mendoza",
+    nombre: "Carlos Mendoza"
     fecha_prestamo: "2024-06-09"
     fecha_devolucion_prevista: "2024-07-24"
 }, {
@@ -27,7 +27,7 @@ TablaPrestamos.createTable({
 }, {
     id_prestamo: 6542316
     id_ejemplar: 5
-    nombre: "Ana Gómez",
+    nombre: "Ana Gómez"
     fecha_prestamo: "2024-07-03"
     fecha_devolucion_prevista: "2024-08-18"
 })
